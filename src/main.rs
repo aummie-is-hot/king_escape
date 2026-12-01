@@ -1,7 +1,7 @@
 /*
-By: <Your Name Here>
+By: Aum Markandey
 Date:
-Program Details: <Program Description Here>
+Program Details: makes a king run on the screen and auto complete the maze. The user can press enter to start the king running. The king will run until it reaches the end of the maze.
 */
 
 mod modules;
