@@ -62,21 +62,144 @@ async fn main() {
     walls.push(StillImage::new("assets/end.png", 70.0, 59.0, 20.0, 541.0, true, 1.0).await);
 
     let mut king = StillImage::new("assets/king.png", 40.0, 40.0, 10.0, 10.0, true, 1.0).await;
-
+let mut stage = 0;
     loop {
         clear_background(BLUE);
         if is_key_down(KeyCode::Enter) {
             king_run = true;
         }
 
-        if king_run {
-            let mut pos = king.pos();
-            pos.x += 1.0;
-            king.set_position(pos);
-        }
+       
      
 
-     
+   
+if king_run {
+
+    
+    if stage == 0 {
+        if king.get_x() < 274.0 {
+            king.set_x(king.get_x() + 2.0);
+        } else {
+            stage = 1;
+        }
+    }
+
+  
+    else if stage == 1 {
+        if king.get_y() < 164.0 {
+            king.set_y(king.get_y() + 2.0);
+        } else {
+            stage = 2;
+        }
+    }
+
+   
+    else if stage == 2 {
+        if king.get_x() > 64.0 {
+            king.set_x(king.get_x() - 2.0);
+        } else {
+            stage = 3;
+        }
+    }
+
+  
+    else if stage == 3 {
+        if king.get_y() < 254.0 {
+            king.set_y(king.get_y() + 2.0);
+        } else {
+            stage = 4;
+        }
+    }
+
+    else if stage == 4 {
+        if king.get_x() < 378.0 {
+            king.set_x(king.get_x() + 2.0);
+        } else {
+            stage = 5;
+        }
+    }
+
+  
+    else if stage == 5 {
+        if king.get_y() > 54.0 {
+            king.set_y(king.get_y() - 2.0);
+        } else {
+            stage = 6;
+        }
+    }
+
+  
+    else if stage == 6 {
+        if king.get_x() < 590.0 {
+            king.set_x(king.get_x() + 2.0);
+        } else {
+            stage = 7;
+        }
+    }
+
+
+    else if stage == 7 {
+        if king.get_y() < 116.0 {
+            king.set_y(king.get_y() + 2.0);
+        } else {
+            stage = 8;
+        }
+    }
+
+  
+    else if stage == 8 {
+        if king.get_x() > 436.0 {
+            king.set_x(king.get_x() - 2.0);
+        } else {
+            stage = 9;
+        }
+    }
+
+  
+    else if stage == 9 {
+        if king.get_y() < 502.0 {
+            king.set_y(king.get_y() + 2.0);
+        } else {
+            stage = 10;
+        }
+    }
+
+  
+    else if stage == 10 {
+        if king.get_x() > 338.0 {
+            king.set_x(king.get_x() - 2.0);
+        } else {
+            stage = 11;
+        }
+    }
+
+    
+    else if stage == 11 {
+        if king.get_y() > 390.0 {
+            king.set_y(king.get_y() - 2.0);
+        } else {
+            stage = 12;
+        }
+    }
+
+ 
+    else if stage == 12 {
+        if king.get_x() > 50.0 {
+            king.set_x(king.get_x() - 2.0);
+        } else {
+            stage = 13;
+        }
+    }
+
+   
+    else if stage == 13 {
+        if king.get_y() < 542.0 {
+            king.set_y(king.get_y() + 2.0);
+        } else {
+            stage = 14;
+        }
+    }
+}
 
 
 
